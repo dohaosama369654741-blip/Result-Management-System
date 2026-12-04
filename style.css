@@ -1,0 +1,30 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.student-row {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.student-row:hover {
+    background-color: #f8faf8;
+}
+
+.student-row:last-child {
+    border-bottom: none;
+}
+
+.pass {
+    color: green;
+    font-weight: bold;
+}
+
+.fail {
+    color: red;
+    font-weight: bold;
+}
